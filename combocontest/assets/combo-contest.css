@@ -1,9 +1,14 @@
 @font-face {
   font-family: 'Handwriting';
-  src: url(./Handwriting-Regular.ttf) format("truetype");
+  src: url(Handwriting-Regular.ttf) format("truetype");
 }
 
 body{
   background-image: url(background.JPG);
   max-width: max-content;
+  font-family: 'Handwriting';
+}
+
+input {
+  font-family: "Handwriting";
 }
