@@ -70,12 +70,13 @@ var clickEvent = (event) => {
 		setTimeout((el)=>{
 			animate(el,{
 				scale:0,
+			}).then( () =>{
+				const cleanSlate = document.querySelector(".cleanslate");
+				cleanSlate.width = 0;
+				cleanSlate.height = 0;
+				cleanSlate.src = "";
 			})
-			cleanSlate.width = 0;
-			cleanSlate.height = 0;
-			cleanSlate.src = "";
-			
-		},2450,el)
+		},2800,el)
 		setTimeout((el)=>{
 			location.href=`./${parent.id}.html`
 			//console.log(parent.id)
