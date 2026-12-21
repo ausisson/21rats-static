@@ -12,13 +12,15 @@ const FORM_TEMPLATE =  `
 const DEFAULT_HTML = "";
 
 
-const submitButtonPress = (event) => {
+const submitButtonPress = () => {
 	const formEl = document.querySelector(FORM_CLASS);
 	console.log(FORM_TEMPLATE)
 	formEl.innerHTML = FORM_TEMPLATE;
 }
 
-const closeSubmissionMenu = (event) => {
+const closeSubmissionMenu = () => {
 	const formEl = document.querySelector(FORM_CLASS);
 	formEl.innerHTML = DEFAULT_HTML;
 }
+
+document.cookie("fompagebeenopened: true");
