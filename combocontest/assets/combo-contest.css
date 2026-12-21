@@ -3,12 +3,40 @@
   src: url(Handwriting-Regular.ttf) format("truetype");
 }
 
-body{
+body {
   background-image: url(background.JPG);
   background-size: cover;
+  
+
   font-family: 'Handwriting';
+  
+
+  /* this is stuff for the alignment. i know it's obvious, be kind */
+  display : flex;
+  flex-direction: column;
+  align-content: center;
+  align-items: center;
+  position: relative;
+ 
 }
 
 input {
   font-family: "Handwriting";
+}
+
+button {
+  font-family: "Handwriting";
+}
+
+div.main-buttons{
+
+}
+
+.submit-button {
+
+}
+
+.viewer-button {
+
+}
 }
